@@ -136,7 +136,7 @@
       "year": "1989"
     },
     {
-      "album": "Brest Of",
+      "album": "Best Of",
       "artist": "Césaria Evora",
       "genre": "",
       "people": [
@@ -145,14 +145,68 @@
       "year": ""
     },
     {
-      "album": "Laundry Service",
-      "artist": "Shakira",
-      "genre": "Chanson",
+      "album": "Ombre et lumiére volume 1",
+      "artist": "iam",
+      "genre": "Rap",
       "people": [
-        "Cécile"
+        "Nico"
       ],
-      "year": "2001"
+      "year": ""
+    },
+    {
+      "album": "dissidaence épisode 1",
+      "artist": "Vitalic",
+      "genre": "Electronic",
+      "people": [
+        "Nico"
+      ],
+      "year": ""
+    },
+    {
+      "album": "Dissidaence épisode 2",
+      "artist": "Vitalic",
+      "genre": "Electronic",
+      "people": [
+        "Nico"
+      ],
+      "year": ""
+    },
+    {
+      "album": "Wild and peaceful",
+      "artist": "Kool and the gang",
+      "genre": "Funk / Soul",
+      "people": [
+        "Nico"
+      ],
+      "year": "1973"
+    },
+    {
+      "album": "best of au choix",
+      "artist": "marvin gaye",
+      "genre": "",
+      "people": [
+        "Nico"
+      ],
+      "year": ""
+    },
+    {
+      "album": "Same as it ever was",
+      "artist": "House of pain",
+      "genre": "Rap",
+      "people": [
+        "Nico"
+      ],
+      "year": ""
+    },
+    {
+      "album": "Shot in the dark",
+      "artist": "Laurent garnier",
+      "genre": "Electronic",
+      "people": [
+        "Nico"
+      ],
+      "year": "1994"
     }
   ],
-  "updated_at": "2026-12-01T20:23:16.141569+00:00"
+  "updated_at": "2026-12-03T01:34:29.493457+00:00"
 }
