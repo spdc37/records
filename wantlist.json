@@ -190,15 +190,6 @@
       "year": ""
     },
     {
-      "album": "Same as it ever was",
-      "artist": "House of pain",
-      "genre": "Rap",
-      "people": [
-        "Nico"
-      ],
-      "year": ""
-    },
-    {
       "album": "Shot in the dark",
       "artist": "Laurent garnier",
       "genre": "Electronic",
@@ -208,5 +199,5 @@
       "year": "1994"
     }
   ],
-  "updated_at": "2026-12-10T17:41:27.931541+00:00"
+  "updated_at": "2026-12-11T18:58:57.096791+00:00"
 }
