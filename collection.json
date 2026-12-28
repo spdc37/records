@@ -1457,7 +1457,25 @@
       "artist": "ZZ top",
       "genre": "Rock",
       "year": "1973"
+    },
+    {
+      "album": "Surrender",
+      "artist": "The chemical brothers",
+      "genre": "Electronic",
+      "year": "1999"
+    },
+    {
+      "album": "Diamons",
+      "artist": "Elton John",
+      "genre": "pop",
+      "year": "2017"
+    },
+    {
+      "album": "same as it ever was",
+      "artist": "House of pain",
+      "genre": "Rap",
+      "year": "1994"
     }
   ],
-  "updated_at": "2026-12-27T09:47:35.483791+00:00"
+  "updated_at": "2026-12-28T10:49:48.313918+00:00"
 }
